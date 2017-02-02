@@ -6,9 +6,10 @@ Lower the sensitivity in the settings window and if that doesn't work lower the 
 
 ### The visualizer is showing all sounds from the computer, i only want it from my media player.
 
-Currently due to limitations of Rainmeter and the plugin used for the audio visualization the complete audio output of your system will be shown on the visualizer. This is something I can’t fix and probably won't get fixed.
+Due to limitations of Rainmeter and the plugin used for the visualization the complete audio output of your system will be shown on the visualizer. This is something I can’t fix.
 
-However there is a option to hide the skin while no media player is running, so it won't show up till you start your media player.
+However there is a option to hide the skin while no media player is running, so it will not show up until it's running.
+
 
 ## Media players
 
