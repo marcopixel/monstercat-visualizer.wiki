@@ -19,8 +19,8 @@ Download and install the **foo_cad** plugin found here: http://poiru.github.io/f
 
 ### Spotify is not working.
 
-Uninstall and reinstall Spotify, launch as administrator. Reinstall the skin and check if the newest SpotifyPlugin is installed on your system.  If the problems still persist, open a [issue](https://github.com/MarcoPixel/Monstercat-Visualizer/issues).
+Uninstall and reinstall Spotify, launch as administrator. Reinstall the skin and check if the newest **SpotifyPlugin** is installed on your system.  If the problems still persist, open a [issue](https://github.com/MarcoPixel/Monstercat-Visualizer/issues).
 
-### Google Play Music Desktop Player.
+### Google Play Music Desktop Player is not working (propertly).
 
-Open the player, click on the menu in the top-left corner and open the Desktop Settings. Then enable the Playback API and restart the player. After that a pop-up should show up in Rainmeter and the player. It should display a 4-digit code which you should input in Rainmeter and if it's correct the error popup should close itself.
+Open the player, click on the menu in the top-left corner and open the **Desktop Settings**. Then enable the **Playback API** and restart the player. After that a pop-up should show up in Rainmeter and the player. It should display a **4-digit code** which you should input in Rainmeter and if it's correct the error popup should close itself.
