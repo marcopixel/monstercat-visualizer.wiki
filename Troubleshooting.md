@@ -24,3 +24,7 @@ Uninstall and reinstall Spotify, launch as administrator. Reinstall the skin and
 ### Google Play Music Desktop Player is not working (properly).
 
 Open the player, click on the menu in the top-left corner and open the **Desktop Settings**. Then enable the **Playback API** and restart the player. You may be asked to add an exception to your firewall. After that a pop-up should show up in Rainmeter and the player. It should display a **4-digit code** which you should input in Rainmeter and if it's correct the error popup should close itself.
+
+### MusicBee is not working.
+
+Open the MusicBee settings (Edit -> Preferences), click on **Plugins** in the menu and enable the **CD Art Display plugin**.
