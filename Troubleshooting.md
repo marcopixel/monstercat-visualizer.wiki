@@ -19,7 +19,13 @@ Download and install the **foo_cad** plugin found here: http://poiru.github.io/f
 
 ### Spotify is not working.
 
-Uninstall and reinstall Spotify, launch as administrator. Reinstall the skin and check if the newest **SpotifyPlugin** is installed on your system.  If the problems still persist, open an [issue](https://github.com/MarcoPixel/Monstercat-Visualizer/issues).
+Uninstall and reinstall Spotify, launch as administrator. Reinstall the skin and check if the newest **SpotifyPlugin** is installed on your system.
+
+If you are using AVG, please disable Link scanner as shown in the gif below:
+
+![gif](https://i.gyazo.com/3960cbaf9abb257bbc6c3f7edb786833.gif)
+
+If the problems still persist, open an [issue](https://github.com/MarcoPixel/Monstercat-Visualizer/issues).
 
 ### Google Play Music Desktop Player is not working (properly).
 
