@@ -26,6 +26,8 @@ Download and install the **foo_cad** plugin found here: http://poiru.github.io/f
 
 Uninstall and reinstall Spotify, launch as administrator. Reinstall the skin and check if the newest **SpotifyPlugin** is installed on your system.
 
+Also try to **change your DNS server** to the **[Google DNS ](https://www.howtogeek.com/164981/how-to-switch-to-opendns-or-google-dns-to-speed-up-web-browsing/)** and check your **[hosts file](http://www.thewindowsclub.com/hosts-file-in-windows)** if there are any Spotify servers blocked there.
+
 If you are using **AVG**, please disable **Link scanner** as shown in the gif below:
 
 ![gif](https://i.gyazo.com/3960cbaf9abb257bbc6c3f7edb786833.gif)
