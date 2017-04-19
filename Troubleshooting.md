@@ -2,7 +2,7 @@
 
 ### The visualizer is not moving or not working.
 
-Lower the sensitivity in the settings window or check out the [Troubleshooting AudioLevel plugin](https://forum.rainmeter.net/viewtopic.php?p=123883#p123883) post on the official forums for more help.
+Increase the sensitivity in the settings window or check out the [Troubleshooting AudioLevel plugin](https://forum.rainmeter.net/viewtopic.php?p=123883#p123883) post on the official forums for more help.
 
 
 ### The visualizer bars are cut off on the top.
