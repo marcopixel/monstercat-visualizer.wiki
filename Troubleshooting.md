@@ -34,6 +34,11 @@ If you are using **AVG**, please disable **Link scanner** as shown in the gif be
 
 If the problems still persist, open an [issue](https://github.com/MarcoPixel/Monstercat-Visualizer/issues).
 
+
+### Web media players are not working
+
+You will need to install a browser extension for it to work. Currently there is a [Chrome](https://chrome.google.com/webstore/detail/webnowplaying-companion/jfakgfcdgpghbbefmdfjkbdlibjgnbli) and a [Firefox](https://addons.mozilla.org/en-US/firefox/addon/webnowplaying-companion/) extension.
+
 ### Google Play Music Desktop Player is not working (properly).
 
 Open the player, click on the menu in the top-left corner and open the **Desktop Settings**. Then enable the **Playback API** and restart the player. You may be asked to add an exception to your firewall. After that a pop-up should show up in Rainmeter and the player. It should display a **4-digit code** which you should input in Rainmeter and if it's correct the error popup should close itself.
