@@ -1,5 +1,5 @@
 ## Overview
-| Option | Supported media players | Description |
+| Option/Setting | Supported media players | Description |
 | ------------- | ------------- | ------------- |
 | **OFF** | All players  | No dynamic coloring, color will be static even if the song changes.  |
 | **GENRE**  | AIMP, CAD, iTunes, WMP, Winamp  | This will fetch the genre from the songs metadata and change it to the genre colors used in the videos. |
