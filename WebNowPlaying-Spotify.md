@@ -2,6 +2,7 @@
 
 ## Requirements
 * Spotify Desktop (not the Windows Store version)
+* Rainmeter skin with WebNowPlaying support
 * Basic reading skills
 
 ## Installation
