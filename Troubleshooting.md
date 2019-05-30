@@ -24,16 +24,7 @@ Download and install the **foo_cad** plugin found here: http://poiru.github.io/f
 
 ### Spotify is not working.
 
-Uninstall and reinstall Spotify, launch as administrator. Reinstall the skin and check if the newest **SpotifyPlugin** is installed on your system.
-
-Also try to **change your DNS server** to the **[Google DNS ](https://www.howtogeek.com/164981/how-to-switch-to-opendns-or-google-dns-to-speed-up-web-browsing/)** and check your **[hosts file](http://www.thewindowsclub.com/hosts-file-in-windows)** if there are any Spotify servers blocked there.
-
-If you are using **AVG**, please disable **Link scanner** as shown in the gif below:
-
-![gif](https://i.gyazo.com/3960cbaf9abb257bbc6c3f7edb786833.gif)
-
-If the problems still persist, open an [issue](https://github.com/MarcoPixel/Monstercat-Visualizer/issues).
-
+Spotify is no longer supported directly since an update from Spotify broke the plugin, but you can still access it via the WebNowPlaying plugin. For more information, click here: https://github.com/marcopixel/Monstercat-Visualizer/wiki/WebNowPlaying-Spotify
 
 ### Web media players are not working
 
