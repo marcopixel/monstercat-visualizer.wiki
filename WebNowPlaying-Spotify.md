@@ -36,7 +36,7 @@ If you don't want the design customizations ([example screenshot](https://camo.g
 spicetify config inject_css 0 replace_colors 0
 ```
 
-To finish the installation, enter the following command to backup the **Spotify **application data and apply the changes made by **spicetify-cli**:
+To finish the installation, enter the following command to backup the **Spotify** application data and apply the changes made by **spicetify-cli**:
 
 ```bash
 spicetify backup apply
