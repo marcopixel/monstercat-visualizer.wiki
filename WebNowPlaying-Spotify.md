@@ -42,4 +42,4 @@ To finish the installation, enter the following command to backup the **Spotify*
 spicetify backup apply
 ```
 
-After applying, **Spotify **should restart and it should work instantly.
+After applying, **Spotify** should restart and it should work instantly.
