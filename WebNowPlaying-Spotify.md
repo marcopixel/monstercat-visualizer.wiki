@@ -28,7 +28,7 @@ to initialize the application and then enter
 spicetify config extensions webnowplaying.js
 ```
 
-to enable the **[WebNowPlaying](https://github.com/tjhrulz/WebNowPlaying)** extension in the config. This will add the required Javascript code to the Spotify application which essentially acts as a **bridge between Spotify and Rainmeter** and allows us to communicate with the app.
+to enable the **WebNowPlaying** extension in the config. This will add the required Javascript code to the Spotify application which essentially acts as a **bridge between Spotify and Rainmeter** and allows us to communicate with the app.
 
 If you don't want the design customizations ([example screenshot](https://camo.githubusercontent.com/558d705a70e390b8b465c3f97d6276cf36e16efa/68747470733a2f2f692e696d6775722e636f6d2f3765694b64316b2e706e67)), you have to disable them with this command:
 
@@ -36,7 +36,7 @@ If you don't want the design customizations ([example screenshot](https://camo.g
 spicetify config inject_css 0 replace_colors 0
 ```
 
-To finish the installation, enter the following command to backup the **Spotify **application data and apply the changes made by **[spicetify-cli](https://github.com/khanhas/spicetify-cli)**:
+To finish the installation, enter the following command to backup the **Spotify **application data and apply the changes made by **spicetify-cli**:
 
 ```bash
 spicetify backup apply
