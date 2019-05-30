@@ -4,6 +4,7 @@
 | **OFF** | All players  | No dynamic coloring, color will be static even if the song changes.  |
 | **GENRE**  | AIMP, CAD, iTunes, WMP, Winamp  | This will fetch the genre from the songs metadata and change it to the genre colors used in the videos. |
 | **COVER** | All players | This will change the color to the most prominent color used in the cover image.  |
+| **WINDOWS** | All players | This will change the color depending on the color set as accent color in Windows. You could use this to change the color based on the wallpaper.  |
 
 
 
