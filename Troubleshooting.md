@@ -24,7 +24,7 @@ Download and install the **foo_cad** plugin found here: http://poiru.github.io/f
 
 ### Spotify is not working.
 
-Spotify is no longer supported directly since an update from Spotify broke the plugin, but you can still access it via the WebNowPlaying plugin. For more information, click here: https://github.com/marcopixel/Monstercat-Visualizer/wiki/WebNowPlaying-Spotify
+**Spotify is no longer supported directly** since an update from Spotify broke the plugin, but you can still access it via the **WebNowPlaying** plugin. For more information, click here: https://github.com/marcopixel/Monstercat-Visualizer/wiki/WebNowPlaying-Spotify
 
 ### Web media players are not working
 
