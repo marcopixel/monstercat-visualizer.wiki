@@ -7,15 +7,7 @@
 
 ## Installation
 
-Open **Powershell** from the start menu or by pressing <kbd>WIN</kbd>+<kbd>R</kbd> and then entering `powershell`.
-
-Enter the following command:
-
-```bash
-Invoke-WebRequest "https://raw.githubusercontent.com/khanhas/spicetify-cli/master/install.ps1" | Invoke-Expression
-```
-
-INFO: You might get an error regarding "Internet Explorer Engine", simply launch IE once and then you can download it.
+**Follow the installation instructions for spicetify-cli here: https://github.com/khanhas/spicetify-cli/wiki/Installation**
 
 This will install **[spicetify-cli](https://github.com/khanhas/spicetify-cli)** on your machine which we need to get access to Spotify. With this program you can also modify the design of Spotify, add new features and more but for our purposes, we will just enable the **[WebNowPlaying](https://github.com/tjhrulz/WebNowPlaying)** extension and disable all customizations.
 
